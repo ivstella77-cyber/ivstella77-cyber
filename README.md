@@ -1,16 +1,26 @@
-## Hi there 👋
+# 안녕하세요, 김효은입니다 👋
+# はじめまして、キム・ヒョウンです
 
-<!--
-**ivstella77-cyber/ivstella77-cyber** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+🇰🇷 한국 한국외국어대학교 융합일본지역학과 1학년입니다. 일본 IT 기업의 웹 엔지니어를 목표로 공부하고 있습니다.
+🇯🇵 韓国外国語大学融合日本地域学科の1年生です。日本のIT企業でWebエンジニアとして働くことを目指して学習しています。
 
-Here are some ideas to get you started:
+## 🙋 자기소개 / 自己紹介
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+| | 한국어 | 日本語 |
+|---|---|---|
+| 이름 / 名前 | 김효은 | キム・ヒョウン（kim Hyoeun）|
+| 소속 / 所属 | 한국외국어대학교 융합일본지역학과 1학년 | 韓国外国語大学 融合日本地域学科 1年 |
+| 관심 분야 / 興味のある分野 | 웹 개발, AI 에이전트 | Web開発、AIエージェント |
+| 목표 / 目標 | 일본 IT 기업의 웹 엔지니어 | 日本のIT企業でWebエンジニアになること |
+
+## 📚 지금 공부하고 있는 것 / 現在学習中のこと
+
+- HTML · CSS · JavaScript
+- Git · GitHub
+- AI 에이전트와 함께 개발하기 / AIエージェントを活用した開発（Google Antigravity, Gemini）
+- 일본어 (JLPT N3 준비 중) / 日本語（JLPT N3の合格に向けて学習中）
+
+## 📫 연락처 / 連絡先
+
+- GitHub: https://github.com/ivstella77-cyber
+- Email: ivstella77@gmail.com
