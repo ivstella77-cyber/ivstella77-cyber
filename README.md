@@ -20,6 +20,10 @@
 - AI 에이전트와 함께 개발하기 / AIエージェントを活用した開発（Google Antigravity, Gemini）
 - 일본어 (JLPT N3 준비 중) / 日本語（JLPT N3の合格に向けて学習中）
 
+## 🌐 만든 것 / 制作物
+
+- [자기소개 페이지 / 自己紹介ページ](https://ivstella77-cyber.github.io/profile/)
+
 ## 📫 연락처 / 連絡先
 
 - GitHub: https://github.com/ivstella77-cyber
