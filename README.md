@@ -20,9 +20,15 @@
 - AI 에이전트와 함께 개발하기 / AIエージェントを活用した開発（Google Antigravity, Gemini）
 - 일본어 (JLPT N3 준비 중) / 日本語（JLPT N3の合格に向けて学習中）
 
-## 🌐 만든 것 / 制作物
 
-- [자기소개 페이지 / 自己紹介ページ](https://ivstella77-cyber.github.io/profile/)
+## 🛠️ 만든 것 / 制作物
+
+| 프로젝트 / プロジェクト | 설명 / 説明 | 기술 / 技術 | 링크 / リンク |
+|---|---|---|---|
+| 자기소개 페이지<br>自己紹介ページ | 한·일 전환, 다크모드 지원<br>日韓切り替え・ダークモード対応 | HTML, CSS, JS | [Demo](https://ivstella77-cyber.github.io/profile/) · [Code](https://github.com/ivstella77-cyber/profile) |
+| To-Do 앱<br>ToDoアプリ | 필터, 진행률, 새로고침 후 유지<br>フィルター・進捗率・データ保持 | HTML, CSS, JS, localStorage | [Demo](https://ivstella77-cyber.github.io/todo/) · [Code](https://github.com/ivstella77-cyber/todo) |
+
+<img src="https://raw.githubusercontent.com/ivstella77-cyber/todo/main/images/screenshot.png" width="360" alt="To-Do app screenshot">
 
 ## 📫 연락처 / 連絡先
 
