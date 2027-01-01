@@ -27,8 +27,18 @@
 |---|---|---|---|
 | 자기소개 페이지<br>自己紹介ページ | 한·일 전환, 다크모드 지원<br>日韓切り替え・ダークモード対応 | HTML, CSS, JS | [Demo](https://ivstella77-cyber.github.io/profile/) · [Code](https://github.com/ivstella77-cyber/profile) |
 | To-Do 앱<br>ToDoアプリ | 필터, 진행률, 새로고침 후 유지<br>フィルター・進捗率・データ保持 | HTML, CSS, JS, localStorage | [Demo](https://ivstella77-cyber.github.io/todo/) · [Code](https://github.com/ivstella77-cyber/todo) |
+| [flashcards](https://github.com/ivstella77-cyber/flashcards) | 라이트너 학습법 기반 영어 단어 암기 카드 웹 앱 / ライトナー学習法による英単語暗記カードWebアプリ | HTML, CSS, ES Modules, `localStorage`, `node:test`, ESLint, GitHub Actions |
 
 <img src="https://raw.githubusercontent.com/ivstella77-cyber/todo/main/images/todo_screenshot_01.png" width="360" alt="To-Do app screenshot">
+
+## 🧰 기술 스택 / 技術スタック
+
+![HTML5](https://img.shields.io/badge/HTML5-E34F26?logo=html5&logoColor=white)
+![CSS3](https://img.shields.io/badge/CSS3-1572B6?logo=css3&logoColor=white)
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?logo=javascript&logoColor=black)
+![Node.js](https://img.shields.io/badge/Node.js-339933?logo=nodedotjs&logoColor=white)
+![Git](https://img.shields.io/badge/Git-F05032?logo=git&logoColor=white)
+![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-2088FF?logo=githubactions&logoColor=white)
 
 ## 📫 연락처 / 連絡先
 
